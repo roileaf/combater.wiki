@@ -8,7 +8,11 @@ PF2e Combater is three tools for Pathfinder 2e combat in Foundry VTT, in one sma
 | Counts the actions and reactions each creature spends, from chat cards, rolls and token movement. Handles Slowed, Stunned and Quickened, and runs **End turn**, **Delay** and **Ready**. | Reads the creature's real options and the battlefield, builds a turn that fits its actions, previews it on the canvas, and runs it step by step with undo. | Records what each character knows about each creature. Runs Recall Knowledge through the GM, and keeps player suggestions limited to what their character has learned. |
 | [[Action Tracker]] · [[Turn Controls]] | [[Planner Panel]] · [[Auto-fill]] | [[Intel Tracker]] · [[Recall Knowledge]] |
 
-You can use any one without the others. A table that only wants the tracker can switch the planner off ([[Minimal Bar and Tracker Only Mode]]), and the GM decides how much planning help players get.
+You don't have to use all three:
+
+- **Tracker and Intel, no planner:** set *Combater mode* to **Tracker only** ([[Minimal Bar and Tracker Only Mode]]). Intel stays available from the brain tool and the combat tracker.
+- **Intel only:** turn off *Auto-open on turn start* and leave the panel closed. The brain tool, the combat tracker's brain buttons, Known creatures and the GM's editor all work without it. Recall Knowledge itself is rolled from the planner or from PF2e HUD.
+- **Planner for the GM only:** see the player limits in the [[GM Guide]].
 
 <p align="center"><img src="https://raw.githubusercontent.com/wiki/roileaf/pf2e-combater/images/panel-plan.png" alt="The Combater planner with a planned turn" width="460"></p>
 <p align="center"><img src="https://raw.githubusercontent.com/wiki/roileaf/pf2e-combater/images/minimal-bar.png" alt="The minimal bar" width="700"></p>
