@@ -63,7 +63,7 @@ Player Auto-fill never reads an NPC's unrevealed weaknesses, resistances, immuni
 - A creature's level is only used once its identity is known.
 - An NPC's reach is taken from its size unless its Strikes are known.
 - A Reactive Strike is only avoided once it's known.
-- False information is never used by the planner.
+- False information a character believes is used as if it were true (from version 2.9.3), so a planted weakness or DC misleads the plan the same way it misleads the player. A world setting turns this off.
 
 GM-run creatures use real stats.
 

@@ -72,7 +72,10 @@ A table under the creature's name: characters across, known facts down. Each cel
 
 - A false fact is believed by the whole party, or only by the characters it was added for.
 - Players see it as ordinary truth.
-- The planner never uses false facts.
+- **The player's planner believes it too** (from version 2.9.3). For the characters who believe it, Auto-fill treats a false weakness, resistance, immunity, save DC, Perception DC or trait as real, so a character told "weak to fire" gets fire suggested. A false fact replaces the real one of the same kind. In 2.9.2 and earlier, false facts were shown to players but ignored by the planner.
+- The world setting *False information steers player Auto-fill* (on by default) turns this off, so false facts are shown but never planned around.
+- A prepared false fact that is still hidden changes nothing.
+- The GM's own planning always uses the real stats.
 
 ## What players see
 
