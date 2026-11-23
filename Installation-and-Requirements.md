@@ -31,7 +31,6 @@ Combater works on its own. With these modules active it does more; see [[Integra
 | PF2e Hazarder | "Disable hazard" steps for tracked hazards |
 | PF2e Commanderer | Plans and issues a commander's tactics |
 | PF2e Summons Assistant | Choose the creature and placement before casting a summon |
-| Bestiary Tracking | Uses the party's shared creature knowledge |
 | PF2e Reaction Checker, Sundry | Shared "reaction used" state |
 | PF2e Exploit Vulnerability | Its result is recorded as Intel |
 | Animater | Pick a finisher animation for a step |

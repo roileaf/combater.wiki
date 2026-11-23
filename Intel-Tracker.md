@@ -31,7 +31,6 @@ A fact is known either by the **whole party** or by **particular characters**.
 | The GM's editor | Anything, at any time | Whoever the GM selects |
 | **What the party sees** | During combat, an enemy's Strike is recorded when it attacks, and an action or reaction when it uses one in view. A Strike outside its own turn also reveals its Reactive Strike | The whole party |
 | Exploit Vulnerability | Success: the highest weakness. Critical success: all weaknesses, resistances and immunities. Either one also reveals the Details note | The thaumaturge |
-| Bestiary Tracking | Its revealed entries are used alongside Combater's | The party |
 
 "What the party sees" is the world setting *Learn Intel from what the party sees*, on by default. Abilities posted only to the GM aren't learned.
 
