@@ -1,63 +1,67 @@
 # Auto-fill
 
-Auto-fill scores every action the creature can take, then searches for the best combination that fits the turn. It's always a suggestion: every step is editable, and **Browse** lets you build the turn by hand.
+Auto-fill scores every action the creature can take, then searches for the best combination that fits its actions. It's a suggestion: every step can be changed, and you can build the turn by hand in the [[Action Browser]].
 
-For the scoring itself, see [[How Auto-fill Decides]].
+- What it can plan: [[What the Planner Can Plan]]
+- How it scores: [[How Auto-fill Decides]]
 
 ## Using it
 
-- **Auto-fill** builds a turn. **Shift-click** discards the current plan and rebuilds.
-- **‹ Plan N of M ›** steps through the next-best plans.
-- **Right-click Auto-fill** for **Why this plan?**: what it gains and drops against the runner-up.
-- If you add steps yourself first, Auto-fill fills around them, continuing their multiple attack penalty and Strike count.
-- *Auto-fill at turn start* (per user, off by default) runs it automatically when a turn starts that is yours to plan. A plan you already made is kept.
-
-## What it can plan
-
-- **Strikes**, melee, ranged and thrown, with the multiple attack penalty.
-- **Spells:** a curated catalog plus pattern-based classification, respecting slots, focus points and prepared/spontaneous/innate entries. Wands, scrolls and spell gems are tracked against their own charges.
-- **Skill and basic actions** (Stride, Step, Demoralize, Trip, Grapple, Recall Knowledge, Raise a Shield…), only when usable now.
-- **Feats and class actions** read from the actor's items.
-- **Move-and-strike plays:** "Stride → Strike", Step-first and Stand-first variants, and Stride to flank.
-- **Weapon handling:** Draw, Sheathe, Release, Reload and Swap Items.
-- **Companions and minions:** Command an Animal, with the minion's two actions.
-- **Summoners:** Act Together, and the eidolon's Strikes on shared actions.
-- **Magus:** Spellstrike is tracked as spent and recharged; ranged Spellstrike is supported.
-- **Summons, commander tactics, hazards:** with the matching module. See [[Integrations]].
-
-It looks one turn ahead (a plan that ends where you can attack next round beats one that leaves you Striding again), and it considers the enemy's turn (ending next to more enemies costs more, and Striding away from a Reactive Strike counts the free attack).
+- **Auto-fill** builds a turn. **Shift-click** rebuilds from scratch.
+- **‹ Plan N of M ›** steps through the alternatives. The first few are spread across different kinds of turn (Strikes, class actions, skills, support, movement, items, spells).
+- **Why this plan?** explains the choice. See [[Planner Panel]].
+- If you add steps yourself first, Auto-fill fills around them and continues their multiple attack penalty.
+- *Auto-fill at turn start* (your own setting, off by default) runs it when a turn starts that is yours to plan. A plan you already made is kept.
 
 ## Steering it
 
 ### Resource use
 
-**Conserve / Normal / Burst** in Plan setup. Conserve protects slots, consumables and limited uses; Burst spends more freely. A plan never spends the same slot, focus point or consumable twice.
+**Conserve / Normal / Burst**, in Plan setup. Conserve protects spell slots, consumables and limited uses; Burst spends them more freely. Your choice is saved in your browser. A plan never spends the same slot, focus point or consumable twice.
 
 ### Tactic
 
-- **NPCs (GM):** a role and a temperament, with optional fine-tuning. See [[GM Guide]].
-- **Characters:** a role only: Auto, Melee Striker, Ranged Striker, Spell Damage, Healer, Buffer, Debuffer, Defender, Support, Skirmisher. The role changes which whole plans are preferred, not just single actions.
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/roileaf/pf2e-combater/images/tactic-pc.png" alt="A character's tactic window" width="400"> <img src="https://raw.githubusercontent.com/wiki/roileaf/pf2e-combater/images/tactic-npc.png" alt="An NPC's tactic window" width="400"></p>
+
+**Characters** pick a role: Auto, Melee Striker, Ranged Striker, Spell Damage, Healer, Buffer, Debuffer, Defender, Support, Skirmisher. The role changes which whole plans are preferred.
+
+**NPCs** (GM) get a role and a temperament, with optional fine-tuning:
+
+- **Role:** Auto, Boss, Lieutenant, Minion, Brute, Skirmisher, Artillery, Controller, Defender, Support.
+- **Temperament:** Auto, Aggressive, Cautious, Opportunist, Berserker, Coward.
+- **Fine-tune priorities**, each from −3 to +3. Actions: damage, survival, control, mobility, support, reaction. Targets: finish wounded, pressure specialists, punish threats, avoid defenders, prefer nearest, prefer objective.
+
+A tactic never changes what's legal. It only changes which legal plan is preferred.
 
 ### Turn intent
 
-Rules Auto-fill must follow this turn: lock the target, require an action, no spell slots, stay ranged, end in cover, or save an action. **Keep** carries a rule into later turns until the encounter ends.
+Rules the plan must follow this turn:
 
-### Learning from your choices
+- lock the target
+- require an action
+- no spell slots
+- stay ranged
+- end in cover
+- save the final action
 
-Thumbs up/down a plan, or edit what Auto-fill suggested (removing a step is a soft "no", adding your own a soft "yes"), and it learns what you like for that character. The "Why" text says so, and the Tactic window lists what it learned with **Forget** and **Forget all**. Learning is per player and per character.
+Each rule has its own **Keep** lock that carries it into later turns.
+
+### Learning from you
+
+Thumbs up or down a plan, or edit what Auto-fill suggested (removing a step is a soft "no", adding your own a soft "yes"), and it learns what you like for that character. The Tactic window lists what it learned, with **Forget** and **Forget all**. Learning is saved with your Foundry user, per character.
 
 ## What players get
 
-Player Auto-fill never reads enemy stats the character doesn't know. It uses the player's own numbers, plus exactly the facts their character has learned. See [[Intel and Recall Knowledge]].
+Player Auto-fill never uses enemy stats the character doesn't know. See [[Intel Tracker]].
 
-The GM controls how much Auto-fill players have:
+The GM controls how much of it players have:
 
 | Setting | Effect |
 |---|---|
-| *Auto-fill for players* | **Always**, **Last two actions only**, or **Last action only**. "Last action only" makes it a third-action suggester: players choose their first two actions, then Auto-fill appears with ideas for what's left |
-| *Hide Auto-fill from players* | Removes it for players entirely |
-| *Show PF2e check previews to players* | Lets players see success chances from PF2e's own roll context |
+| *Auto-fill for players* | **Always**, **Last two actions only**, or **Last action only**. With "Last action only", players choose their first two actions themselves and Auto-fill appears for the third |
+| *Hide Auto-fill from players* | Removes it for players |
+| *Show PF2e check previews to players* | Lets players see success chances |
 | *Enable spell recommendations* | Includes curated spells in full-turn plans |
-| *Hide untrained skill actions* | Hides skill actions the combatant isn't trained in |
+| *Hide untrained skill actions* | Hides skill actions the creature isn't trained in |
 
-The GM always has Auto-fill.
+While Auto-fill is held back from a player, their resource use, Intent, Loadout and Clock controls are hidden too. The GM always has Auto-fill.

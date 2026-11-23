@@ -37,6 +37,7 @@ Combater works on its own. With these modules active it does more; see [[Integra
 | Animater | Pick a finisher animation for a step |
 | PF2e Avoid Notice | Combater leaves Defend and Rage at combat start to it |
 | PF2e Guarder | Uses its reaction pool for guardians |
+| PF2e Visioner | Detection and cover are used for targeting |
 
 ## Languages
 

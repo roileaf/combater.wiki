@@ -1,51 +1,50 @@
 # Player Guide
 
-## What you can do
+What you see depends on your GM's settings: the full planner, only the tracker bar, or Auto-fill only for your last action.
 
-- Plan and run your own combatant's turn.
-- Track your actions and reaction, and End turn, Delay or Ready.
-- See what your character knows about enemies.
-- Share your plan with the GM.
+## Your turn
 
-What you see depends on your GM's settings. Your GM may give you the full planner, only the tracker bar, or Auto-fill only for your last action.
+1. The panel opens when your turn starts, or press **Alt+Shift+C**.
+2. The action diamonds show what you have left. They empty as you roll from your sheet, move your token, or run steps from Combater.
+3. **Auto-fill** suggests a turn, or **Browse** lets you pick actions.
+4. Target an enemy in Foundry as usual. Strikes use your current target.
+5. Run steps with **▶** or **Run next**.
+6. **End turn**, or **▾** for Delay and Ready.
 
-## A turn
+You can't change the action count yourself. If it's wrong, ask the GM to click the glyphs.
 
-1. The panel opens when your turn starts (or press **Alt+Shift+C**).
-2. **Auto-fill** suggests a turn, or **Browse** lets you pick actions.
-3. Target an enemy in Foundry as usual. Strikes use your current target.
-4. Run steps with **▶** or **Run next**.
-5. **End turn**, or **▾** for Delay and Ready.
-
-Combater also counts actions you take outside it: rolling from your sheet and moving your token both spend actions in the tracker.
+Turn buttons and Recall Knowledge need a GM connected.
 
 ## Make it yours
 
-- **Tactic:** pick a role (Melee Striker, Ranged Striker, Spell Damage, Healer, Buffer, Debuffer, Defender, Support, Skirmisher) so Auto-fill prefers that kind of turn.
+- **Minimal bar** instead of the window, with the parts you choose in *Customize minimal bar*.
+- **Tactic:** a role such as Melee Striker, Healer or Skirmisher, so Auto-fill prefers that kind of turn.
 - **Resource use:** Conserve, Normal or Burst.
 - **Turn intent:** rules for this turn, such as "no spell slots" or "stay ranged".
 - **Favorites:** star actions in the browser.
-- **Thumbs up/down:** Auto-fill learns what you like for that character.
-- **Minimal bar:** a small bar instead of the window. Choose its parts in *Customize minimal bar*.
-- **Auto-fill at turn start**, **Run browser picks on your turn**, **Remember panel position** and other per-user options are in [[Settings]].
+- **Thumbs up / down:** Auto-fill learns what you like for that character.
+- **Auto-fill at turn start**, **Run browser picks on your turn**, **Show actions in the combat tracker** and more are in [[Settings]].
 
 ## What you know about enemies
 
-Auto-fill only uses what your character has learned. It won't target a weakness you haven't discovered.
+Suggestions only use what your character has learned. Combater won't aim for a weakness you haven't discovered.
 
-- Use **Recall Knowledge** to learn more. You pick a question, roll, and the GM tells you what you learn.
+- Use **Recall Knowledge** to learn more. See [[Recall Knowledge]].
 - What you learn is yours until the GM shares it with the party.
+- You also learn an enemy's attacks and abilities by seeing it use them.
 - Open a creature's Intel from the brain button on its combat tracker row, or by clicking it as a step's target.
-- **Known creatures** (brain button in Token Controls, or **Alt+Shift+K**) lists everything your characters know, any time.
+- **Known creatures** (the brain tool in Token Controls, or **Alt+Shift+K**) lists everything your characters know, any time.
 
-## Companions, summons and friends
+## Companions and summons
 
-- **Animal companions and minions:** Command an Animal is offered, with what the minion does.
+- **Animal companions and minions:** Command an Animal is offered with what the companion would do.
 - **Eidolons:** Act Together and the eidolon's Strikes are planned on your shared actions.
-- **Summons:** with PF2e Summons Assistant, choose the creature and placement before casting.
+- **Summons:** with PF2e Summons Assistant, choose the creature and its square before casting.
+
+## If the GM runs your turn
+
+Your plan is sent to the GM as you build it. If you disconnect, the GM can finish and run your turn.
 
 ## If something looks wrong
 
-- An action missing from the browser may be hidden by the GM, untrained, or unusable right now. Its row says why.
-- Turn buttons need a GM connected.
-- See [[FAQ and Troubleshooting]].
+See [[FAQ and Troubleshooting]].

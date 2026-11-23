@@ -1,39 +1,34 @@
 # Getting Started
 
-## Open the panel
+## Open it
 
-- Click the **Combater tool** (crosshairs) in the **Token Controls** toolbar, or press **Alt+Shift+C**.
-- By default it also opens by itself when a combatant's turn starts (*Auto-open on turn start*).
+- Click the **crosshairs** tool in the **Token Controls** toolbar, or press **Alt+Shift+C**.
+- By default it also opens when a combatant's turn starts (*Auto-open on turn start*).
 - The GM's window follows the **selected token**. A player's window shows their own combatant.
 
-Combater works out of combat too: select a token and open the panel to plan against the creatures on the scene.
+It works out of combat too: select a token and open the panel to plan against the creatures on the scene.
 
-## Your first turn
+## The three parts in one minute
 
-1. Click **Auto-fill** for a suggested turn, or **Browse** to pick actions yourself.
-2. Use **‹ Plan N of M ›** to look at the next-best plans.
-3. Hover a step to preview it on the canvas.
-4. Run steps with **▶**, or use **Run next** / **Run all** in the footer.
-5. When you're done, **End turn**, or open **▾** for **Delay** and **Ready**.
+**Track.** During your turn the action diamonds empty as you act, whether you roll from your sheet, move your token, or run a step from Combater. The reaction glyph shows whether your reaction is spent. See [[Action Tracker]].
 
-A step that still needs something says so: choose a target, pick a square for a Stride, place a template. Strikes use your current Foundry target.
+**Plan.** Click **Auto-fill** for a suggested turn, or **Browse** to pick actions yourself. **‹ Plan N of M ›** steps through alternatives. Hover a step to preview it on the canvas, and run it with **▶** or **Run next**. See [[Planner Panel]] and [[Auto-fill]].
+
+**Know.** Use Recall Knowledge to learn about a creature. The GM decides what your character learns, and the brain buttons show what you know. See [[Intel Tracker]].
+
+When you're done, **End turn**, or open **▾** for **Delay** and **Ready**. See [[Turn Controls]].
+
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/roileaf/pf2e-combater/images/turn-menu.png" alt="The planner with the End turn menu open" width="460"></p>
 
 ## Two sizes
 
-- **Full planner:** the complete window, with the plan, reasons and tools.
-- **Minimal bar:** a small floating bar with the action glyphs, your plan as chips, upcoming turns and End turn. Switch from the panel's **…** menu.
+- **Full planner:** the complete window.
+- **Minimal bar:** a small floating bar with your plan as chips, the action glyphs, upcoming turns and End turn. Click the **Minimal mode** icon in the planner's toolbar, and the expand icon on the bar to go back.
 
-If your table only wants the tracker and turn buttons, set *Combater mode* to **Tracker only**. See [[The Panel]].
+If your table only wants tracking and turn buttons, set *Combater mode* to **Tracker only**. See [[Minimal Bar and Tracker Only Mode]].
 
 ## For GMs
 
-- On an NPC's turn, open **Plan setup → Tactic** to set its role and temperament. See [[GM Guide]].
-- Reveal what players may know about a creature with **Intel**. See [[Intel and Recall Knowledge]].
+- On an NPC's turn, **Plan setup → Tactic** sets its role and temperament. See [[GM Guide]].
+- Select a creature and click the **brain** tool in Token Controls to edit what the party knows about it.
 - Decide how much Auto-fill players get in [[Settings]].
-
-## Screenshots
-
-| | |
-|:-:|:-:|
-| <img src="https://raw.githubusercontent.com/roileaf/pf2e-combater/main/media/readme/turn-menu.png" width="360"><br>End turn, Delay, Ready | <img src="https://raw.githubusercontent.com/roileaf/pf2e-combater/main/media/readme/browser.png" width="360"><br>Action browser |
-| <img src="https://raw.githubusercontent.com/roileaf/pf2e-combater/main/media/readme/intel.png" width="360"><br>Intel editor | <img src="https://raw.githubusercontent.com/roileaf/pf2e-combater/main/media/readme/tactic.png" width="360"><br>NPC tactic |

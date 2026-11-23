@@ -4,13 +4,22 @@
 - [[Installation and Requirements]]
 - [[Getting Started]]
 
-**Using it**
-- [[The Panel]]
-- [[Action Tracking and Turns]]
+**🎯 Action tracker**
+- [[Action Tracker]]
+- [[Turn Controls]]
+- [[Minimal Bar and Tracker Only Mode]]
+
+**🧭 Turn planner**
+- [[Planner Panel]]
+- [[Action Browser]]
 - [[Auto-fill]]
+- [[What the Planner Can Plan]]
 - [[How Auto-fill Decides]]
 - [[Canvas Execution and Undo]]
-- [[Intel and Recall Knowledge]]
+
+**🧠 Intel tracker**
+- [[Intel Tracker]]
+- [[Recall Knowledge]]
 
 **By role**
 - [[GM Guide]]

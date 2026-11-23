@@ -1,38 +1,46 @@
 # PF2e Combater
 
-PF2e Combater is a floating combat advisor for Foundry VTT's Pathfinder 2e system. It reads the acting creature's real options (Strikes, spells, feats, skill actions) and the battlefield around it, and helps you **plan a whole turn, see it on the canvas, and run it step by step**, with undo. It also **tracks the actions you spend** and handles **End turn, Delay and Ready** from the same window.
+PF2e Combater is three tools for Pathfinder 2e combat in Foundry VTT, in one small window:
 
-GMs get tactical recommendations for the creatures they run. Players plan their own turns, and only ever use what their characters know about the enemy.
+| | | |
+|---|---|---|
+| **🎯 Action tracker** | **🧭 Turn planner** | **🧠 Intel tracker** |
+| Counts the actions and reactions each creature spends, from chat cards, rolls and token movement. Handles Slowed, Stunned and Quickened, and runs **End turn**, **Delay** and **Ready**. | Reads the creature's real options and the battlefield, builds a turn that fits its actions, previews it on the canvas, and runs it step by step with undo. | Records what each character knows about each creature. Runs Recall Knowledge through the GM, and keeps player suggestions limited to what their character has learned. |
+| [[Action Tracker]] · [[Turn Controls]] | [[Planner Panel]] · [[Auto-fill]] | [[Intel Tracker]] · [[Recall Knowledge]] |
 
-<p align="center"><img src="https://raw.githubusercontent.com/roileaf/pf2e-combater/main/media/readme/panel.png" alt="The Combater panel planning a turn" width="480"></p>
+You can use any one without the others. A table that only wants the tracker can switch the planner off ([[Minimal Bar and Tracker Only Mode]]), and the GM decides how much planning help players get.
 
-> **No AI, no cloud.** Auto-fill is deterministic, rules-based scoring that runs in your browser. Nothing is sent anywhere, and the same board always produces the same plan.
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/roileaf/pf2e-combater/images/panel-plan.png" alt="The Combater planner with a planned turn" width="460"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/roileaf/pf2e-combater/images/minimal-bar.png" alt="The minimal bar" width="700"></p>
 
-## Start here
+> **No AI, no cloud.** Suggestions come from deterministic, rules-based scoring that runs in your browser. Nothing is sent anywhere, and the same board always produces the same plan.
 
-| I want to… | Page |
-|---|---|
-| Install it and check requirements | [[Installation and Requirements]] |
-| Use it for the first time | [[Getting Started]] |
-| Understand the window, the browser and the minimal bar | [[The Panel]] |
-| Know how actions, reactions, Delay and Ready are tracked | [[Action Tracking and Turns]] |
-| Get a turn suggested, and steer what it suggests | [[Auto-fill]] |
-| Know why it picked a plan | [[How Auto-fill Decides]] |
-| Preview movement and areas, run and undo steps | [[Canvas Execution and Undo]] |
-| Run Recall Knowledge and control what players know | [[Intel and Recall Knowledge]] |
-| Run NPCs, limit players, use the GM tools | [[GM Guide]] |
-| Play a character with it | [[Player Guide]] |
-| Use it with other modules | [[Integrations]] |
-| Look up a setting or keybinding | [[Settings]] |
-| Fix a problem | [[FAQ and Troubleshooting]] |
+## Pages
 
-## What it does, in short
+**Start**
+- [[Installation and Requirements]]
+- [[Getting Started]]
 
-- **Plans turns.** One click builds a turn that fits your action economy; step through the next-best plans, or build your own in the action browser.
-- **Shows the turn on the canvas.** Movement paths and reachable squares, range rings, area templates.
-- **Runs it.** Each step rolls through PF2e: Strikes at the right multiple attack penalty, spells through their spellcasting entry, movement along the planned route. Completed steps can be reverted.
-- **Tracks the turn.** Actions left, the reaction, Slowed/Stunned/Quickened, Delay, Ready, and who acts next.
-- **Keeps enemy knowledge honest.** Recall Knowledge runs through the GM, who decides what each character learns. Player suggestions never use facts their character doesn't know.
+**Action tracker**
+- [[Action Tracker]]: what spends actions, reactions, conditions, the combat tracker glyphs
+- [[Turn Controls]]: End turn, Delay, Ready
+- [[Minimal Bar and Tracker Only Mode]]
+
+**Turn planner**
+- [[Planner Panel]]: the full window
+- [[Action Browser]]
+- [[Auto-fill]]: getting a turn suggested and steering it
+- [[What the Planner Can Plan]]: actions, spells, classes, combos and limits
+- [[How Auto-fill Decides]]
+- [[Canvas Execution and Undo]]
+
+**Intel tracker**
+- [[Intel Tracker]]: who knows what about each creature
+- [[Recall Knowledge]]
+
+**By role and reference**
+- [[GM Guide]] · [[Player Guide]]
+- [[Integrations]] · [[Settings]] · [[FAQ and Troubleshooting]]
 
 ## Links
 

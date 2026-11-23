@@ -2,31 +2,49 @@
 
 ## On the canvas
 
-- **Movement preview** for Strides: the path, the reachable squares, the start and the landing square, limited to the creature's Speed and the scene's diagonal rule.
-- **Recommended landing spots.** A movement step offers up to three; cycle them on the step.
-- **Movement type.** With more than one Speed, a Stride can **fly, burrow, swim or climb**. The chosen Speed sizes the reachable area and is what the token uses.
-- **Tactical routes.** Cycle a Stride between **Approach, Shortest, Safest, Seek Cover, Flank and Escape**.
-- **Vertical movement** for fly and burrow: hold **Shift** and scroll while placing a waypoint.
-- **Teleports** show a range ring and let you click the destination.
-- **Range and area overlays** when hovering ranged or template spells. An area spell offers up to three ranked placements; with several shapes, pick one from cards.
-- **Lingering areas** (cloud, wall, darkness) create a linked countdown effect and remove the template when the duration ends.
-- **Occupied squares.** Movement won't end on another creature's square, including companions, familiars and eidolons that aren't on the encounter tracker.
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/roileaf/pf2e-combater/images/canvas-move.png" alt="A planned Stride previewed on the canvas" width="520"></p>
 
-Right-click on the canvas is left alone, because it's Foundry's pan gesture. Cancel a picker from its button instead.
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/roileaf/pf2e-combater/images/panel-move-plan.png" alt="A Stride then Strike plan" width="440"></p>
+
+**Movement.** Hover a Stride to see its path, distance and where the token ends. Choosing a square shows the reachable area, limited to the creature's Speed and the scene's rules.
+
+- **Waypoints:** Shift-click adds one, Shift-double-click finishes, Shift-right-click removes the last.
+- **Landing spots:** a movement step offers up to three recommended squares (**SPOT n/m** in the step's ⋯).
+- **Movement type:** walk, fly, burrow, swim or climb, for creatures with those Speeds.
+- **Height:** for fly and burrow, hold Shift and scroll while placing a waypoint.
+- **Route:** Approach, Shortest, Safest, Seek Cover, Flank or Escape.
+- **Occupied squares:** a move won't end on another creature's square, including companions and familiars that aren't in the encounter.
+
+**Teleports** show a range ring; click the destination.
+
+**Ranged and area spells** show a range ring with a live distance readout. An area spell offers up to three ranked placements (**AOE n/3**), and you can move the area yourself. Reach Spell's extra 30 feet is shown.
+
+Plain right-click on the canvas is left alone, because it's Foundry's pan gesture. Cancel a picker from its button.
 
 ## Running steps
 
-- **▶** on a step runs it. **Run next** and **Run all** are in the footer.
-- Strikes read your current Foundry target and roll through PF2e at the step's multiple attack penalty.
-- Spells cast through their spellcasting entry. Damage and healing roll through PF2e, so effects like Healing Hands apply.
-- Moves go to the planned destination along the planned route.
-- **Drag to reorder** a step. Grouped steps move as one block.
-- **Duplicate** a step, with its target, weapon and MAP choices, from **⋯**.
-- **Best target.** A normal click on the target button uses your current Foundry target; Shift-click uses the target scoring picked.
+- **▶** on a step, a chip in the minimal bar, or **Run next** / **Run all**.
+- **Strikes** roll through PF2e at the step's multiple attack penalty, on your current Foundry target.
+- **Spells** are cast through their spellcasting entry. A spell attack is rolled at the right penalty, and damage or healing is rolled through PF2e, so effects that change the dice apply.
+- **Movement** uses Foundry's own token movement along the planned route.
+- **Areas** are placed as scene Regions. Sustained and lasting areas get a countdown effect and are removed when it ends.
+- **Skill actions** run through PF2e's own actions.
+- **Recall Knowledge** goes to the GM. See [[Recall Knowledge]].
+- **Summons** go through PF2e Summons Assistant.
+
+A step that needs something asks first: a target, a destination, an area, items to swap.
+
+If the planned target is down, the step switches to the nearest living enemy in reach, or asks you to pick one.
 
 ## Undo
 
-- **Revert** a completed step's real effect: movement returns the token, Stand re-applies prone, area actions delete their template.
-- **Reset** undoes the whole turn in reverse order.
-- Effects that can't safely be undone are flagged for manual cleanup. A summoned creature must be removed by hand.
-- Undo checks for conflicts. If a spell slot, consumable, reload state or position changed again after Combater used it, Revert leaves the newer value and tells you.
+**Revert** undoes a completed step. **Reset** undoes the whole turn, newest first.
+
+| Can be undone | Needs manual cleanup |
+|---|---|
+| Movement, conditions (Stand, Drop Prone), areas | Effects applied to a target |
+| Spell slots, consumables, frequency uses | A summoned creature |
+| Reload state, drawn and stowed items | Intel revealed by Recall Knowledge |
+| Prepared Aid, Combater's own chat cards | Chat cards Combater didn't track |
+
+Undo checks for conflicts. If a slot, consumable, reload state or position changed again after Combater used it, Revert leaves the newer value and tells you.

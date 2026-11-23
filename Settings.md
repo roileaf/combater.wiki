@@ -13,11 +13,11 @@ Open **Configure Settings → PF2e Combater**. *World* settings are set by the G
 | Auto-open on turn start | User | On | Open the panel when a combatant's turn starts |
 | GM: auto-open only on NPC turns | User | Off | For the GM: open on NPC turns, close on player-owned creatures' turns |
 | Remember panel position | User | On | Save the panel's position |
-| Show turn navigation | User | On | Show upcoming turns, End turn and Delay |
+| Show turn navigation | User | On | Show upcoming turns, End turn, Delay and Ready |
 | Run browser picks on your turn | User | On | An action picked from the browser runs at once when it's next and needs nothing more |
 | Show spent-reaction badge on tokens | User | On | Draw the orange badge on a token whose reaction is spent |
-| Show actions in the combat tracker | User | Off | Show remaining actions and reactions in Foundry's and PF2e HUD's combat tracker |
-| Show GM debug tab | User | Off | A GM tab for inspecting scoring inputs and rejected actions |
+| Show actions in the combat tracker | User | Off | Show action and reaction glyphs in Foundry's and PF2e HUD's combat tracker. Players see them for creatures they own |
+| Show GM debug tab | User | Off | Adds scoring inputs, rejected actions and detected actions to the action browser, for the GM |
 
 ## Auto-fill
 
@@ -35,7 +35,7 @@ Open **Configure Settings → PF2e Combater**. *World* settings are set by the G
 
 | Setting | Scope | Default | What it does |
 |---|---|---|---|
-| Disable PF2e Combater for players | World | Off | Hide the panel and toolbar buttons from players |
+| Disable PF2e Combater for players | World | Off | Remove the panel, toolbar tools, keybindings and tracker Intel buttons for players |
 | Learn Intel from what the party sees | World | On | Record an enemy's Strikes, reactions and abilities used in plain view |
 | Reactions before a creature's first turn | World | On | Off: a creature gets its reaction only when its first turn starts |
 | Large creature flanking rule | World | PF2e default | How flanking lines are traced for large creatures. Works without the panel |
@@ -55,7 +55,10 @@ Change these in **Configure Controls**.
 
 These aren't in the settings menu:
 
-- **Tactic**, **turn intent** and **favorites** are saved with the actor or token.
+- **Tactic** is saved on the token or the actor.
 - **Intel** is saved on the creature's world actor.
+- **Hidden actions** are saved on the actor.
 - **Learned preferences** are saved with your Foundry user, per character.
-- **Resource use** (Conserve/Normal/Burst) is saved in your browser.
+- **Favorites** and **resource use** (Conserve/Normal/Burst) are saved in your browser.
+
+See also: [[Minimal Bar and Tracker Only Mode]] for the bar's parts, and [[GM Guide]] for which settings limit players.
