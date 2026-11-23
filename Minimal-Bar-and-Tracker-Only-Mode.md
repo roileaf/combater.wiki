@@ -52,7 +52,7 @@ For tables that want the tracker and turn buttons without the planner.
 
 - Set *Combater mode* to **Tracker only**. The GM can set *Default Combater mode for players*; a player's own choice wins over the GM's default.
 - **Shows:** action and reaction glyphs, condition icons, the readied banner, Delay, upcoming turns, End turn ▾ with Delay and Ready.
-- **Hides:** Auto-fill, Browse, Plan setup, plan chips, Intel and the Clock. The bar can't be expanded into the planner.
+- **Hides:** Auto-fill, Browse, Plan setup, plan chips and the Clock. The bar can't be expanded into the planner.
 - No plan is built in this mode.
 
-Intel is still available from the brain tool in Token Controls and the combat tracker. See [[Intel Tracker]].
+From 2.10.1 the bar also has a **brain** button for Intel, shown whenever there is Intel to open (turn the Intel part off in Customize minimal bar to hide it). Intel is also available from the brain tool in Token Controls and the combat tracker. See [[Intel Tracker]].
