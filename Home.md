@@ -4,7 +4,7 @@ PF2e Combater is three tools for Pathfinder 2e combat in Foundry VTT, in one sma
 
 | | | |
 |---|---|---|
-| **🎯 Action tracker** | **🧭 Turn planner** | **🧠 Intel tracker** |
+| **🎯 Action tracker** | **🧭 Turn planner and executioner** | **🧠 Intel tracker** |
 | Counts the actions and reactions each creature spends, from chat cards, rolls and token movement. Handles Slowed, Stunned and Quickened, and runs **End turn**, **Delay** and **Ready**. | Reads the creature's real options and the battlefield, builds a turn that fits its actions, previews it on the canvas, and runs it step by step with undo. | Records what each character knows about each creature. Runs Recall Knowledge through the GM, and keeps player suggestions limited to what their character has learned. |
 | [[Action Tracker]] · [[Turn Controls]] | [[Planner Panel]] · [[Auto-fill]] | [[Intel Tracker]] · [[Recall Knowledge]] |
 
@@ -26,7 +26,7 @@ You can use any one without the others. A table that only wants the tracker can 
 - [[Turn Controls]]: End turn, Delay, Ready
 - [[Minimal Bar and Tracker Only Mode]]
 
-**Turn planner**
+**Turn planner and executioner**
 - [[Planner Panel]]: the full window
 - [[Action Browser]]
 - [[Auto-fill]]: getting a turn suggested and steering it

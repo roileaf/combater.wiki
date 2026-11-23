@@ -1,6 +1,6 @@
 # Planner Panel
 
-The full window: plan a turn, see why, and run it.
+The full window of the turn planner and executioner: plan a turn, see why, and run it.
 
 <p align="center"><img src="https://raw.githubusercontent.com/wiki/roileaf/pf2e-combater/images/panel-plan.png" alt="The planner with a planned turn" width="480"></p>
 

@@ -9,7 +9,7 @@
 - [[Turn Controls]]
 - [[Minimal Bar and Tracker Only Mode]]
 
-**🧭 Turn planner**
+**🧭 Turn planner and executioner**
 - [[Planner Panel]]
 - [[Action Browser]]
 - [[Auto-fill]]
