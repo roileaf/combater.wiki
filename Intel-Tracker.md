@@ -42,7 +42,7 @@ A fact is known either by the **whole party** or by **particular characters**.
 Open it by selecting a creature and clicking the **brain** tool in Token Controls (or **Alt+Shift+K**), from the brain button on the creature's combat tracker row, or from **Plan setup → Intel**. In PF2e HUD's tracker the GM's button is in the Ctrl row.
 
 - Tick single facts, a whole category, or **Reveal all**. **Save intel** applies it and says what changed.
-- **Reveal style:** **Exact DCs**, or **Bands** (Low / Mid / High against what's typical for the creature's level). The GM always sees exact numbers.
+- **Reveal style:** **Exact DCs**, or **Bands** (Low / Mid / High against what's typical for the creature's level). The GM always sees exact numbers. The world setting *Default Intel reveal style* (from 2.9.4) chooses the style for every creature you haven't set one for; a creature whose editor you've saved keeps its own.
 - Arrows mark the highest and lowest value in a category. **ⓘ** opens an ability's description.
 - **Reset RK attempts** clears everyone's Recall Knowledge attempts against the creature.
 

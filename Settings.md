@@ -36,6 +36,7 @@ Open **Configure Settings → PF2e Combater**. *World* settings are set by the G
 | Setting | Scope | Default | What it does |
 |---|---|---|---|
 | Disable PF2e Combater for players | World | Off | Remove the panel, toolbar tools, keybindings and tracker Intel buttons for players |
+| Default Intel reveal style | World | Exact DCs | **Exact DCs** or **Bands (Low / Mid / High)** for creatures you haven't set a style for (from 2.9.4) |
 | False information steers player Auto-fill | World | On | On: a false fact a character believes is treated as true by that player's plans. Off: players still see it, but plans use real facts only (from 2.9.3) |
 | Learn Intel from what the party sees | World | On | Record an enemy's Strikes, reactions and abilities used in plain view |
 | Reactions before a creature's first turn | World | On | Off: a creature gets its reaction only when its first turn starts |
