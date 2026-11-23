@@ -1,0 +1,61 @@
+# Settings
+
+Open **Configure Settings → PF2e Combater**. *World* settings are set by the GM for everyone. *User* settings are your own, saved per browser.
+
+## Panel
+
+| Setting | Scope | Default | What it does |
+|---|---|---|---|
+| Combater mode | User | Default | **Tracker only** shows the action tracker, End turn and Delay/Ready in a small bar. **Full planner** is the complete window. **Default** uses the GM's choice |
+| Default Combater mode for players | World | Full planner | What players get unless they choose a mode themselves |
+| Minimal mode by default | User | Off | Open as the small floating bar before any saved panel state exists |
+| Customize minimal bar | User | All parts except Intel | Which parts the minimal bar shows |
+| Auto-open on turn start | User | On | Open the panel when a combatant's turn starts |
+| GM: auto-open only on NPC turns | User | Off | For the GM: open on NPC turns, close on player-owned creatures' turns |
+| Remember panel position | User | On | Save the panel's position |
+| Show turn navigation | User | On | Show upcoming turns, End turn and Delay |
+| Run browser picks on your turn | User | On | An action picked from the browser runs at once when it's next and needs nothing more |
+| Show spent-reaction badge on tokens | User | On | Draw the orange badge on a token whose reaction is spent |
+| Show actions in the combat tracker | User | Off | Show remaining actions and reactions in Foundry's and PF2e HUD's combat tracker |
+| Show GM debug tab | User | Off | A GM tab for inspecting scoring inputs and rejected actions |
+
+## Auto-fill
+
+| Setting | Scope | Default | What it does |
+|---|---|---|---|
+| Auto-fill at turn start | User | Off | Run Auto-fill automatically when a turn starts that is yours to plan |
+| Auto-fill for players | World | Always | **Always**, **Last two actions only** or **Last action only** |
+| Hide Auto-fill from players | World | Off | Remove Auto-fill for players |
+| Enable spell recommendations | World | On | Include curated spells in full-turn plans |
+| Hide untrained skill actions | World | On | Hide skill actions the combatant isn't trained in |
+| Show unknown custom actions in alternatives | World | Off | Show actor actions Combater detects but can't score |
+| Show PF2e check previews to players | World | Off | Let players see success chances and use them in ranking. GMs always have them |
+
+## Table rules
+
+| Setting | Scope | Default | What it does |
+|---|---|---|---|
+| Disable PF2e Combater for players | World | Off | Hide the panel and toolbar buttons from players |
+| Learn Intel from what the party sees | World | On | Record an enemy's Strikes, reactions and abilities used in plain view |
+| Reactions before a creature's first turn | World | On | Off: a creature gets its reaction only when its first turn starts |
+| Large creature flanking rule | World | PF2e default | How flanking lines are traced for large creatures. Works without the panel |
+| Raise PC shields when Defending | World | Off | At combat start, raise a held shield for PCs using Defend. Works without the panel |
+| Enrage barbarians at combat start | World | Off | At combat start, apply Rage for PCs with Quick-Tempered. Works without the panel |
+
+## Keybindings
+
+Change these in **Configure Controls**.
+
+| Action | Default |
+|---|---|
+| Toggle PF2e Combater | Alt+Shift+C |
+| Open Known creatures | Alt+Shift+K |
+
+## Stored per character or creature
+
+These aren't in the settings menu:
+
+- **Tactic**, **turn intent** and **favorites** are saved with the actor or token.
+- **Intel** is saved on the creature's world actor.
+- **Learned preferences** are saved with your Foundry user, per character.
+- **Resource use** (Conserve/Normal/Burst) is saved in your browser.
