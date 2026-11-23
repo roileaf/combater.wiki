@@ -2,6 +2,16 @@
 
 Open **Configure Settings → PF2e Combater**. *World* settings are set by the GM for everyone. *User* settings are your own, saved per browser.
 
+## Components
+
+World settings, from 2.10.0. Each switches one of Combater's three parts off for everyone, the GM included. Changes apply at once.
+
+| Setting | Default | Off means |
+|---|---|---|
+| Component: Action tracker | On | No action or reaction glyphs, End turn / Delay / Ready, upcoming turns, combat tracker glyphs, or readied and reaction markers on tokens. The planner still knows how many actions are left |
+| Component: Turn planner and executioner | On | Everyone gets the tracker bar only. With the tracker off too, the Combater window and its toolbar button are gone |
+| Component: Intel tracker | On | No brain buttons, Known creatures, Recall Knowledge or Exploit Vulnerability flows, and nothing is learned from what the party sees. Recall Knowledge is rolled from the sheet, and players plan with no knowledge of enemy stats. Stored Intel is kept |
+
 ## Panel
 
 | Setting | Scope | Default | What it does |
