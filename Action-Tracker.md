@@ -13,7 +13,9 @@ Combater counts what each creature spends on its turn, and shows it as PF2e acti
 | Moving a token on the canvas | By Foundry's recorded path cost against the actor's Speed. At Speed 25, a 35-foot move is two actions |
 | Losing Prone on your own turn | One action (Stand) |
 
-**Never counted:** damage rolls, saving throws, flat checks, initiative, recovery and counteract checks, rerolls, free actions, reactions and passive abilities.
+**Cost no actions:** damage rolls, saving throws, flat checks, initiative, recovery and counteract checks, rerolls, free actions and passive abilities.
+
+**Reactions** cost no actions either, but they are tracked: using one spends the creature's reaction. See [Reactions](#reactions) below.
 
 - Continuing the same movement path shares its allowance; a new path starts another action. Foundry's movement undo gives the action back. Forced movement and teleports aren't Strides.
 - Deleting a tracked chat card removes its spend.
