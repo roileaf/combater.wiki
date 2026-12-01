@@ -24,7 +24,7 @@ Options come from each item's **activities**: weapons, spells, features, and mag
 
 - **Spells:** need to be prepared (or always prepared, at will, innate or pact) and have a slot. Spent uses and recharges show as unavailable.
 - **Odds:** attacks are priced by chance to hit against AC, saves by the chance the target fails, and both by average damage or healing.
-- **Areas:** cones, lines, spheres and cubes are aimed with the same search as PF2e and count the enemies and allies they catch.
+- **Areas:** cones, lines, spheres and cubes are aimed with the same search as PF2e and count the enemies and allies they catch, for example "Catches 3 enemies, about 24 damage in all. Also catches an ally." Cones use the 5e width: as wide at the end as they are long (about 53°). See [Area spells](#area-spells) for how they run.
 - **Extra Attack** (and Extra Attack (2)/(3)) makes every attack of the Attack action.
 - **Multiattack** is read from the monster's text, for example "one with its bite and two with its claws", and becomes one step that makes each attack. When the text offers alternatives ("Or it makes two ranged attacks"), only the first option is used.
 - **Recharge** abilities are preferred while charged; dnd5e rolls the recharge at the start of the creature's turn.
@@ -35,6 +35,20 @@ Auto-fill plans **the action and free movement**, then adds **the bonus action**
 
 - **Opportunity attacks:** a Move that leaves an enemy's reach says who gets the attack, and the plan pays that enemy's expected damage. Enemies that can't react don't count. A bonus-action Disengage (Cunning Action, Nimble Escape) is slotted in front of the move when it's worth more than the bonus action it replaces.
 - **Running steps** goes through the system's own activity use, so slots, uses, templates and cards behave as from the sheet, and midi-qol works if you use it. Spells use the lowest slot that works; **Shift**-click to open the cast dialog and upcast. **Undo** restores the slots, uses, ammunition and legendary points a step spent, and deletes its cards.
+
+## Area spells
+
+From 3.0.1, a planned area spell (Fireball, Burning Hands, Lightning Bolt, a breath weapon) runs like this:
+
+1. The template is placed **where the plan aimed it**: the spot shown in the plan preview. It's a normal dnd5e template, named after the spell and tagged as the system's own.
+2. **Every creature inside it is targeted**, so the damage and save cards list all of them.
+3. The spell is cast through dnd5e, which **doesn't ask you to place a second template**.
+
+An aura that moves with its caster (Spirit Guardians) is attached to the caster's token.
+
+**Undo** removes the template along with the cards and gives the slot back. The template otherwise stays until you delete it, as dnd5e's own do.
+
+To aim it somewhere else, change the area in the plan before running the step. A spell cast from the sheet, or a step with no planned area (no scene), places its template the usual dnd5e way.
 
 ## Reactions
 
