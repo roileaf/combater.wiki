@@ -1,5 +1,7 @@
 # Intel Tracker
 
+> In a D&D 5e world the categories hold 5e facts (AC & Saves, Vulnerabilities...) and Study replaces Recall Knowledge. See [D&D 5e](D%26D-5e#intel-and-study).
+
 Intel is what the characters know about a creature. Combater records it per creature and per character, shows it to players, and limits their suggestions to it.
 
 ## What can be known

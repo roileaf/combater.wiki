@@ -1,6 +1,6 @@
 # Settings
 
-Open **Configure Settings → PF2e Combater**. *World* settings are set by the GM for everyone. *User* settings are your own, saved per browser.
+Open **Configure Settings → PF2e Combater** (called **Combater** in a D&D 5e world). *World* settings are set by the GM for everyone. *User* settings are your own, saved per browser.
 
 ## Components
 
@@ -50,7 +50,8 @@ World settings, from 2.10.0. Each switches one of Combater's three parts off for
 | False information steers player Auto-fill | World | On | On: a false fact a character believes is treated as true by that player's plans. Off: players still see it, but plans use real facts only (from 2.9.3) |
 | Learn Intel from what the party sees | World | On | Record an enemy's Strikes, reactions and abilities used in plain view |
 | Reactions before a creature's first turn | World | On | Off: a creature gets its reaction only when its first turn starts |
-| Large creature flanking rule | World | PF2e default | How flanking lines are traced for large creatures. Works without the panel |
+| Large creature flanking rule | World | PF2e default | How flanking lines are traced for large creatures. Works without the panel. Hidden in D&D 5e worlds |
+| D&D 5e: Flanking | World | Off | D&D 5e only. The optional flanking rule: **Off**, **Advantage** or **+2 to hit**. Prices melee attacks, plans moves into flanking squares and applies to the roll. See [[D&D 5e]] (from 3.0.0) |
 | Raise PC shields when Defending | World | Off | At combat start, raise a held shield for PCs using Defend. Works without the panel |
 | Enrage barbarians at combat start | World | Off | At combat start, apply Rage for PCs with Quick-Tempered. Works without the panel |
 

@@ -1,5 +1,7 @@
 # Recall Knowledge
 
+> D&D 5e uses **Study** instead: see [D&D 5e](D%26D-5e#intel-and-study).
+
 Recall Knowledge runs through the GM, who decides the outcome and what is learned. It needs socketlib and a connected GM.
 
 ## For the player

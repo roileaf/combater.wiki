@@ -3,7 +3,7 @@
 ## Requirements
 
 - **Foundry VTT v14**
-- **Pathfinder 2e system**
+- **Pathfinder 2e**, **Starfinder 2e** or **D&D 5e** (dnd5e 5.0 or later) system. See [[D&D 5e]] for what differs there
 - **socketlib** module, enabled in the world. Players' turn controls (End turn, Delay, Ready), shared plans and Recall Knowledge go through it, and need a GM connected.
 
 ## Install
@@ -23,7 +23,7 @@ After an update, everyone at the table should reload Foundry so their browser pi
 
 ## Optional modules
 
-Combater works on its own. With these modules active it does more; see [[Integrations]] for details.
+Combater works on its own. With these modules active it does more; see [[Integrations]] for details. They're PF2e modules: none of them does anything in a D&D 5e world.
 
 | Module | What Combater does with it |
 |---|---|

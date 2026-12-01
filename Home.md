@@ -1,6 +1,6 @@
 # PF2e Combater
 
-PF2e Combater is three tools for Pathfinder 2e combat in Foundry VTT, in one small window:
+PF2e Combater is three tools for Pathfinder 2e combat in Foundry VTT, in one small window. It also runs on Starfinder 2e and, from 3.0.0, on **D&D 5e**: see [[D&D 5e]].
 
 | | | |
 |---|---|---|
@@ -45,6 +45,9 @@ So "Intel only" is the first two off, and "Tracker and Intel" is the planner off
 **Intel tracker**
 - [[Intel Tracker]]: who knows what about each creature
 - [[Recall Knowledge]]
+
+**Other systems**
+- [[D&D 5e]]: the 5e turn, reactions, legendary actions, flanking, Intel and Study
 
 **By role and reference**
 - [[GM Guide]] · [[Player Guide]]

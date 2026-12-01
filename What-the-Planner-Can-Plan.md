@@ -1,5 +1,7 @@
 # What the Planner Can Plan
 
+> This page describes Pathfinder 2e. For D&D 5e (activities, Extra Attack, Multiattack, legendary actions, reactions), see [[D&D 5e]].
+
 Options are read from the actor itself, not from a fixed list.
 
 ## Actions
