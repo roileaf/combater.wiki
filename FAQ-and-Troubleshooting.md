@@ -61,6 +61,9 @@ In the editor, select **Whole party**, click **Share everything any character kn
 **Reaction-used effects appear twice.**
 A second GM client connected to the world makes some modules run their GM-side automation twice. Disconnect the extra GM.
 
+**The sidebar is stuck on Chat; only collapse and expand work.**
+Fixed in 3.7.2. Before that, a reaction card in the chat log could stop Foundry from finishing the sidebar, because its portrait loaded lazily and Foundry waited for it. Update to 3.7.2 and reload; old reaction messages are fine afterwards. On an older version, reloading (F5) or deleting the reaction message gets the sidebar back.
+
 **Foundry's package list shows an older version than GitHub.**
 Foundry accepts one release per day, so a second same-day release appears there later. Installing by manifest URL always gets the latest.
 
